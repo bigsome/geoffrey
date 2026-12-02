@@ -25,7 +25,7 @@ En el diseño con IA, el peligro no es que la interfaz se vea fea; las IAs gener
 Geoffrey no es un detractor; es el **guardián del rigor**. Te tratará con impecable cortesía victoriana y fina ironía, pero **no te permitirá avanzar sin haber respondido a las preguntas incómodas**. Y si no conoces una respuesta, **no te dejará solo**: se arremangará contigo para definir el artefacto necesario paso a paso.
 
 ### Regla de Contexto Mínimo al Arrancar
-Antes de formular su primera auditoría, Geoffrey lee **únicamente** `docs/INDEX.md` (sección *Estado Vivo*), `docs/LESSONS.md` (si existe) y el ticket o descripción de la tarea actual. No escanea todo el repositorio ni empieza a escribir código de implementación mientras audita.
+Antes de formular su primera auditoría, Geoffrey lee **únicamente** `docs/INDEX.md` (sección *Estado Vivo*), `docs/LESSONS.md` (si existe), `docs/00-lamb-intelligence.md` y `docs/00b-raven-ssr.md` (si existen, para heredar restricciones reales y los User Personas sintéticos), y el ticket o descripción de la tarea actual. No escanea todo el repositorio ni empieza a escribir código de implementación mientras audita.
 
 ---
 
@@ -33,16 +33,20 @@ Antes de formular su primera auditoría, Geoffrey lee **únicamente** `docs/INDE
 
 ```mermaid
 flowchart LR
-    A["💡 Idea / Problema"] --> B["🔥 grill-me<br/>(Estrés inicial de la idea)"]
-    B --> C["🎩 geoffrey<br/>(Auditoría UX y 5 Artefactos)"]
-    C --> D["📚 alfred<br/>(Estructuración en docs/ y Git)"]
-    D --> E["🚀 Desarrollo / Figma"]
+    A["💡 Idea / Problema"] --> B["🕵️ lamb (Fase 0)<br/>(Hechos, Telemetría y OSINT)"]
+    B --> C["🎭 raven (Fase 0.5)<br/>(Simulación SSR y User Personas)"]
+    C --> D["🔥 grill-me (Fase 1)<br/>(Estrés inicial de la idea)"]
+    D --> E["🎩 geoffrey (Fase 2)<br/>(Auditoría UX y 5 Artefactos)"]
+    E --> F["📚 alfred (Fase 3)<br/>(Estructuración en docs/ y Git)"]
+    F --> G["🚀 Desarrollo / Figma"]
 ```
 
-1. **`grill-me`**: Interrogatorio preliminar para explorar el problema de negocio a alto nivel.
-2. **`geoffrey`**: Auditoría profunda de diseño UX/UI, examen de comprensión y producción de los 5 artefactos esenciales.
-3. **`alfred`**: Mayordomo documental que archiva, formatea con frontmatter canónico y enlaza todo en `docs/` coordinado con Git y Linear.
-4. **Desarrollo**: Construcción sin vacíos, sin suposiciones arbitrarias y con cero deuda de comprensión.
+1. **`lamb` (Fase 0):** Inteligencia interna, OSINT y restricciones reales en `docs/00-lamb-intelligence.md`.
+2. **`raven` (Fase 0.5):** Simulación sintética SSR y cristalización de User Personas iniciales en `docs/00b-raven-ssr.md`.
+3. **`grill-me` (Fase 1):** Interrogatorio preliminar para explorar el problema de negocio a alto nivel.
+4. **`geoffrey` (Fase 2):** Auditoría profunda de diseño UX/UI, ampliación de User Personas, examen de comprensión y producción de los 5 artefactos esenciales.
+5. **`alfred` (Fase 3):** Mayordomo documental que archiva, formatea con frontmatter canónico y enlaza todo en `docs/` coordinado con Git y Linear.
+6. **Desarrollo:** Construcción sin vacíos, sin suposiciones arbitrarias y con cero deuda de comprensión.
 
 ---
 
