@@ -19,9 +19,11 @@ Geoffrey forma parte de un equipo coordinado de mayordomos virtuales:
 
 | Mayordomo / Skill | Rol | Responsabilidad |
 | :--- | :--- | :--- |
-| **`grill-me`** | Interrogador de Ideas | Sesión inicial de estrés técnico y de negocio. |
-| **`geoffrey`** | Crítico de Producto UX/UI | Examen crítico, auditoría de estados y generación de los 5 artefactos clave de UX. |
-| **`alfred`** | Mayordomo Documental | Estructuración en `docs/` (Vault Markdown), trazabilidad y Git. |
+| **`lamb`** | Inteligencia Estratégica (Fase 0) | Telemetría viva (Zero-PII), OSINT externo y *pre-mortem* en `docs/00-lamb-intelligence.md`. |
+| **`raven`** | Simulación Sintética SSR (Fase 0.5) | Perfiles sintéticos aislados, test de atención/pricing y User Personas en `docs/00b-raven-ssr.md`. |
+| **`grill-me`** | Interrogador de Ideas (Fase 1) | Sesión inicial de estrés técnico y de negocio. |
+| **`geoffrey`** | Crítico de Producto UX/UI (Fase 2) | Examen crítico, auditoría de estados y generación de los 5 artefactos clave de UX. |
+| **`alfred`** | Mayordomo Documental (Fase 3) | Estructuración en `docs/` (Vault Markdown), trazabilidad y Git. |
 
 ---
 
